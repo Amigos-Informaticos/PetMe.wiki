@@ -1,0 +1,1 @@
+Hecho por DTv2. Un equipo interno de [Amigos Informáticos](https://github.com/Amigos-Informaticos).
