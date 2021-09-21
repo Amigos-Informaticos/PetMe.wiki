@@ -33,15 +33,15 @@ Para la base de datos, se ha decidido utilizar SQL, bajo la premisa de reducir l
 * Flask
 * Pytest
 
-### Testing
+## Testing
 Debido a que el proceso de construcción será orientado a pruebas de software, se consideró añadir ésta sección, donde se especifiquen las herramientas y librerías que serán empleadas para el proceso de creación y ejecución de pruebas.  
-#### Pytest
+### Pytest
 Para la creación y ejecución de pruebas unitarias en el servidor desarrollado en Python, se aprovecharán las cualidades provistas por la librería de testing Pytest. Ésta librería nos permitirá escribir pruebas unitarias de forma rápida y concisa. Dentro del contexto del desarrollo guiado por pruebas, Pytest nos permitirá agilizar el proceso de desarrollo, permitiéndonos escribir pruebas expresivas y legibles, con las cuales podamos crear software de calidad y con un alto nivel de cobertura.  
-#### Postman
+### Postman
 Para probar la funcionalidad de la interfaz provista por el servidor, se hará uso de la herramienta Postman, la cual nos permite crear flujos de comunicación con el servidor, y verificar que el comportamiento es el esperado.  
 Postman brinda herramientas muy útiles, con las cuales se pueden definir los endpoints que se buscan probar, la información que se debe proveer a cada endpoint, y la información que se espera recibir de vuelta de cada endpoint. Además, se pueden definir suites de pruebas, las cuales contengan un conjunto específico de casos de prueba con una secuencia específica, con las cuales se busca simular la interacción de un usuario real contra los casos de uso definidos en los requerimientos del proyecto. De ésta forma, Postman nos permitirá probar, en un alto nivel, el funcionamiento del servidor y de la interfaz que éste expone.  
-#### Jest
+### Jest
 De acuerdo al principio de construcción de pruebas para comprobar funcionalidad, se ha elegido utilizar Jest como framework de testing para el sistema cliente. Con Jest, se pueden definir archivos de pruebas como unidad de contexto, y dentro de cada archivo definir un conjunto de pruebas. Las pruebas buscarán comprobar el funcionamiento correcto del sistema desde un punto de vista de alto nivel, verificando que la comunicación con el servidor funcione de forma correcta, y que el sistema cliente reaccione de forma correspondiente a lo definido en los casos de uso.  
-#### GitHub Workflows
+### GitHub Workflows
 La herramienta GitHub, permite crear flujos de acciones, las cuales pueden ser ejecutadas en máquinas virtuales provistas por la organización. Éstas acciones podrán ejecutarse bajo ciertos eventos o disparadores. El objetivo de utilizar estas herramientas, es probar de forma continua que todos los componentes del sistema funcionan correctamente a lo largo del desarrollo en una base automática.
 De ésta forma, no es necesario que los desarrolladores ejecuten las pruebas de forma manual, sino que basta con que actualicen sus progresos en el repositorio para disparar todo un conjunto de pruebas que buscan comprobar que el trabajo se lleva a cabo de forma correcta y sin errores.  
