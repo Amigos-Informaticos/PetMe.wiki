@@ -4,4 +4,4 @@ Actualmente el sistema solo es desarrollado por dos personas. Si necesitas poner
 * edsonmanuelcarballovera@gmail.com
 * alealvort10@gmail.com
 
-También puedes tuitear a @EdsonManuelVera o @VeggieCode
+También puedes tuitear a [@EdsonManuelVera](https://twitter.com/EdsonManuelVera) o [@VeggieCode](https://twitter.com/VeggieCode)
